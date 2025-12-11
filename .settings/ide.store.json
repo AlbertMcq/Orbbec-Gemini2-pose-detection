@@ -1,0 +1,4 @@
+{
+  "device": "STM32G431RBT6",
+  "toolchain": "GCC"
+}
