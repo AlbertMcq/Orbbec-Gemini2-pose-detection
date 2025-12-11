@@ -1,0 +1,971 @@
+﻿2025-12-06 15:48:19.581 INFO  [21096] [loggerInit@15] **********************************************
+2025-12-06 15:48:19.582 INFO  [21096] [loggerInit@16]  OrbbecViewer launched! Welcome!! 
+2025-12-06 15:48:19.583 INFO  [21096] [loggerInit@17]  	- Version: V2.3.5
+2025-12-06 15:48:19.583 INFO  [21096] [loggerInit@18]  	- Company: Orbbec Inc.
+2025-12-06 15:48:19.583 INFO  [21096] [loggerInit@19]  	- Website: https://www.orbbec.com/
+2025-12-06 15:48:19.583 INFO  [21096] [loggerInit@20]  	- Documentation: 
+2025-12-06 15:48:19.583 INFO  [21096] [loggerInit@21] **********************************************
+2025-12-06 15:48:21.681 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 15:48:21.682 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 15:48:21.682 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 15:48:21.682 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 15:48:21.682 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 15:48:21.682 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 15:48:23.699 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:48:23.702 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:23.704 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.704 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.706 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:23.706 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 15:48:23.706 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 15:48:23.708 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 15:48:23.709 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 15:48:23.709 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:23.711 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 15:48:23.713 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:23.713 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:23.716 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 15:48:23.717 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 0, range: 0 - 3000, default: 0
+2025-12-06 15:48:23.720 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:48:23.722 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 15:48:23.724 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 15:48:23.726 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 15:48:23.728 ERROR [27572] [PropertyManager::syncProperty@441] init property failed: 141@Repeat the identify process when the device is identified as USB2., Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:48:23.732 INFO  [27572] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:23.733 ERROR [27572] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:48:23.733 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.733 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:23.734 INFO  [27572] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:23.780 INFO  [26716] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.782 INFO  [26716] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:23.783 INFO  [26716] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:23.784 INFO  [26716] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 15:48:23.792 INFO  [26716] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:23.792 INFO  [26716] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 15:48:23.806 INFO  [26716] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:23.806 INFO  [26716] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:23.835 INFO  [27888] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.837 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:48:23.838 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:48:23.839 INFO  [27888] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.839 INFO  [18256] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:23.841 INFO  [18256] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:23.842 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:48:23.843 INFO  [18256] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:23.844 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:23.845 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:48:23.845 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:48:23.846 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:48:23.847 INFO  [18256] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 15:48:23.854 INFO  [18256] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:23.854 INFO  [18256] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:48:23.869 INFO  [18256] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:23.869 INFO  [18256] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:23.869 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:48:23.871 INFO  [27888] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 15:48:23.885 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:48:23.885 INFO  [27888] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:23.899 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:23.899 INFO  [27888] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 15:48:23.914 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:48:23.915 INFO  [27888] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 15:48:23.934 INFO  [27888] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:48:23.934 INFO  [27888] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:24.735 INFO  [27572] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 15:48:25.436 INFO  [27144] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 15:48:25.452 INFO  [27144] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 15:48:37.430 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 15:48:37.430 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 15:48:37.430 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 15:48:37.430 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 15:48:37.430 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 15:48:37.430 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 15:48:37.610 INFO  [21096] [PropertyManager::write@471] write property: 2000@Color Sensor Auto Exposure -> 1
+2025-12-06 15:48:37.626 INFO  [21096] [PropertyManager::read@519] read property: 2000@Color Sensor Auto Exposure -> 1
+2025-12-06 15:48:37.642 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:37.646 INFO  [21096] [PropertyManager::write@471] write property: 2003@Auto White Balance -> 1
+2025-12-06 15:48:37.657 INFO  [21096] [PropertyManager::read@519] read property: 2003@Auto White Balance -> 1
+2025-12-06 15:48:37.673 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:37.674 INFO  [21096] [PropertyManager::write@475] write property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:37.687 INFO  [21096] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:37.703 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:37.704 INFO  [21096] [PropertyManager::write@475] write property: 2006@UVC image sharpness setting -> 99
+2025-12-06 15:48:37.718 INFO  [21096] [PropertyManager::read@523] read property: 2006@UVC image sharpness setting -> 99
+2025-12-06 15:48:37.734 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:48:37.735 INFO  [21096] [PropertyManager::write@475] write property: 2008@UVC image saturation setting -> 32
+2025-12-06 15:48:37.749 INFO  [21096] [PropertyManager::read@523] read property: 2008@UVC image saturation setting -> 32
+2025-12-06 15:48:37.767 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:48:37.768 INFO  [21096] [PropertyManager::write@475] write property: 2009@UVC image contrast setting -> 40
+2025-12-06 15:48:37.780 INFO  [21096] [PropertyManager::read@523] read property: 2009@UVC image contrast setting -> 40
+2025-12-06 15:48:37.797 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:48:37.798 INFO  [21096] [PropertyManager::write@475] write property: 2015@Power Line Frequency -> 0
+2025-12-06 15:48:37.812 INFO  [21096] [PropertyManager::read@523] read property: 2015@Power Line Frequency -> 0
+2025-12-06 15:48:37.828 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:48:37.830 INFO  [21096] [PropertyManager::write@471] write property: 3@Laser emitter enable -> 0
+2025-12-06 15:48:37.844 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:48:37.859 INFO  [21096] [PropertyManager::write@475] write property: 99@Laser Energy Level Control -> 5
+2025-12-06 15:48:37.875 INFO  [21096] [PropertyManager::read@523] read property: 99@Laser Energy Level Control -> 5
+2025-12-06 15:48:39.436 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:48:39.439 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:39.443 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.443 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.446 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:39.446 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 15:48:39.446 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 15:48:39.449 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 15:48:39.449 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 15:48:39.449 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:39.454 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 15:48:39.458 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:39.458 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:39.462 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 15:48:39.464 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 203, range: 0 - 3000, default: 0
+2025-12-06 15:48:39.466 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:48:39.467 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 15:48:39.469 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 15:48:39.471 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 15:48:39.472 ERROR [23388] [PropertyManager::syncProperty@441] init property failed: 141@Repeat the identify process when the device is identified as USB2., Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:48:39.475 INFO  [23388] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:39.476 ERROR [23388] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:48:39.476 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.476 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:39.476 INFO  [23388] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:39.504 INFO  [27308] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.506 INFO  [27308] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 1000, range: 200 - 2500, default: 1000
+2025-12-06 15:48:39.508 INFO  [27308] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:39.509 INFO  [27308] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 1000
+2025-12-06 15:48:39.527 INFO  [27308] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 1000, range: 200 - 2500, default: 1000
+2025-12-06 15:48:39.527 INFO  [27308] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 15:48:39.541 INFO  [27308] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:39.542 INFO  [27308] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:39.542 INFO  [11624] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.544 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:48:39.545 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:48:39.545 INFO  [11624] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.547 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:48:39.547 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:39.547 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:48:39.548 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:48:39.548 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:48:39.549 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:48:39.549 INFO  [11624] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 15:48:39.558 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:48:39.558 INFO  [11624] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:39.572 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:39.573 INFO  [11624] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 15:48:39.588 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:48:39.588 INFO  [11624] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 15:48:39.604 INFO  [11624] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:48:39.604 INFO  [11624] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:39.605 INFO  [10968] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:39.606 INFO  [10968] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1000, range: 200 - 2500, default: 1000
+2025-12-06 15:48:39.607 INFO  [10968] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:39.608 INFO  [10968] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1000
+2025-12-06 15:48:39.621 INFO  [10968] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1000, range: 200 - 2500, default: 1000
+2025-12-06 15:48:39.621 INFO  [10968] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:48:39.635 INFO  [10968] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:39.635 INFO  [10968] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:40.299 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 15:48:40.299 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 15:48:40.300 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 15:48:40.300 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 15:48:40.300 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 15:48:40.300 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 15:48:40.489 INFO  [23388] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 15:48:40.497 INFO  [21096] [PropertyManager::write@471] write property: 2000@Color Sensor Auto Exposure -> 1
+2025-12-06 15:48:40.504 INFO  [21096] [PropertyManager::read@519] read property: 2000@Color Sensor Auto Exposure -> 1
+2025-12-06 15:48:40.520 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:40.521 INFO  [21096] [PropertyManager::write@471] write property: 2003@Auto White Balance -> 1
+2025-12-06 15:48:40.536 INFO  [21096] [PropertyManager::read@519] read property: 2003@Auto White Balance -> 1
+2025-12-06 15:48:40.553 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:40.554 INFO  [21096] [PropertyManager::write@475] write property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:40.568 INFO  [21096] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:40.584 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:40.585 INFO  [21096] [PropertyManager::write@475] write property: 2006@UVC image sharpness setting -> 99
+2025-12-06 15:48:40.599 INFO  [21096] [PropertyManager::read@523] read property: 2006@UVC image sharpness setting -> 99
+2025-12-06 15:48:40.615 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:48:40.615 INFO  [21096] [PropertyManager::write@475] write property: 2008@UVC image saturation setting -> 32
+2025-12-06 15:48:40.629 INFO  [21096] [PropertyManager::read@523] read property: 2008@UVC image saturation setting -> 32
+2025-12-06 15:48:40.645 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:48:40.646 INFO  [21096] [PropertyManager::write@475] write property: 2009@UVC image contrast setting -> 40
+2025-12-06 15:48:40.660 INFO  [21096] [PropertyManager::read@523] read property: 2009@UVC image contrast setting -> 40
+2025-12-06 15:48:40.677 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:48:40.678 INFO  [21096] [PropertyManager::write@475] write property: 2015@Power Line Frequency -> 0
+2025-12-06 15:48:40.690 INFO  [21096] [PropertyManager::read@523] read property: 2015@Power Line Frequency -> 0
+2025-12-06 15:48:40.707 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:48:40.709 INFO  [21096] [PropertyManager::write@471] write property: 3@Laser emitter enable -> 0
+2025-12-06 15:48:40.723 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:48:40.738 INFO  [21096] [PropertyManager::write@475] write property: 99@Laser Energy Level Control -> 5
+2025-12-06 15:48:40.754 INFO  [21096] [PropertyManager::read@523] read property: 99@Laser Energy Level Control -> 5
+2025-12-06 15:48:42.307 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:48:42.310 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:42.312 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.312 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.314 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:42.314 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 15:48:42.314 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 15:48:42.316 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 15:48:42.316 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 15:48:42.316 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:42.317 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 15:48:42.319 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:42.319 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:42.321 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 15:48:42.323 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 205, range: 0 - 3000, default: 0
+2025-12-06 15:48:42.324 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:48:42.326 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 15:48:42.328 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 15:48:42.330 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 15:48:42.331 ERROR [27908] [PropertyManager::syncProperty@441] init property failed: 141@Repeat the identify process when the device is identified as USB2., Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:48:42.335 INFO  [27908] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 15:48:42.336 ERROR [27908] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:48:42.336 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.336 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:42.336 INFO  [27908] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:48:42.387 INFO  [26540] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.389 INFO  [26540] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:42.389 INFO  [26540] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:42.390 INFO  [26540] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 15:48:42.398 INFO  [26540] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:42.398 INFO  [26540] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 15:48:42.412 INFO  [26540] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:42.412 INFO  [26540] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:42.413 INFO  [21176] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.416 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:48:42.416 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:48:42.417 INFO  [21176] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.418 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:48:42.419 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:42.420 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:48:42.421 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:48:42.421 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:48:42.422 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:48:42.423 INFO  [21176] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 15:48:42.429 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:48:42.429 INFO  [21176] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:48:42.445 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:48:42.445 INFO  [21176] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 15:48:42.459 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:48:42.460 INFO  [21176] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 15:48:42.477 INFO  [21176] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:48:42.477 INFO  [21176] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:42.479 INFO  [28100] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:48:42.481 INFO  [28100] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:42.482 INFO  [28100] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:42.483 INFO  [28100] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 15:48:42.491 INFO  [28100] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:48:42.492 INFO  [28100] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:48:42.506 INFO  [28100] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:48:42.506 INFO  [28100] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:48:43.343 INFO  [27908] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 15:48:43.859 INFO  [28152] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 15:48:43.874 INFO  [28152] [PropertyManager::read@523] read property: 75@Depth Precision Level -> 0
+2025-12-06 15:48:44.045 INFO  [10396] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 15:48:44.060 INFO  [10396] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 15:48:51.922 INFO  [21096] [PropertyManager::read@519] read property: 105@Trigger out enable -> 1
+2025-12-06 15:48:51.928 INFO  [21096] [OBDeviceExt::updateSyncConfig@733] Update devcie sync Config Success!
+2025-12-06 15:48:51.928 INFO  [21096] [SensorPanel::drawDeviceSyncConfig@3131] Sync multi-sync config succeed!
+2025-12-06 15:51:10.040 DEBUG [12164] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@64] device removed:Orbbec Gemini2-uid:4353707
+2025-12-06 15:51:13.095 DEBUG [28460] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@78] device added:Orbbec Gemini2-uid:4353707
+2025-12-06 15:51:17.092 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 15:51:17.092 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 15:51:17.092 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 15:51:17.092 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 15:51:17.092 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 15:51:17.092 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 15:51:19.105 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:51:19.106 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:51:19.107 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.107 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.108 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 15:51:19.108 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 15:51:19.108 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 15:51:19.109 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 15:51:19.109 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 15:51:19.109 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 15:51:19.109 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 15:51:19.110 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:51:19.110 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:51:19.111 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 15:51:19.112 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 0, range: 0 - 3000, default: 0
+2025-12-06 15:51:19.113 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:51:19.115 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 15:51:19.116 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 15:51:19.117 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 15:51:19.118 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 141@Repeat the identify process when the device is identified as USB2. -> 0, range: 0 - 1, default: 0
+2025-12-06 15:51:19.119 INFO  [1176] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 15:51:19.120 ERROR [1176] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:51:19.120 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.120 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:51:19.120 INFO  [1176] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:51:19.168 INFO  [10156] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.170 INFO  [10156] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:51:19.170 INFO  [10156] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:51:19.170 INFO  [10156] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 15:51:19.183 INFO  [10156] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:51:19.184 INFO  [10156] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 15:51:19.199 INFO  [10156] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:51:19.199 INFO  [10156] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:51:19.231 INFO  [17876] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.232 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:51:19.232 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:51:19.233 INFO  [17876] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.233 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:51:19.234 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:51:19.234 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:51:19.235 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:51:19.236 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:51:19.236 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:51:19.237 INFO  [17876] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 15:51:19.244 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:51:19.245 INFO  [17876] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:51:19.259 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:51:19.260 INFO  [17876] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 15:51:19.275 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:51:19.275 INFO  [17876] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 15:51:19.291 INFO  [17876] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:51:19.291 INFO  [17876] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:51:19.293 INFO  [28092] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:51:19.295 INFO  [28092] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:51:19.296 INFO  [28092] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:51:19.297 INFO  [28092] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 15:51:19.308 INFO  [28092] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:51:19.308 INFO  [28092] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:51:19.321 INFO  [28092] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:51:19.321 INFO  [28092] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:51:20.127 INFO  [1176] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 15:51:20.841 INFO  [11992] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 15:51:20.857 INFO  [11992] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 15:52:07.535 DEBUG [21660] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@64] device removed:Orbbec Gemini2-uid:4353707
+2025-12-06 15:52:10.646 DEBUG [21072] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@78] device added:Orbbec Gemini2-uid:4353707
+2025-12-06 15:52:14.630 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 15:52:14.630 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 15:52:14.630 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 15:52:14.630 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 15:52:14.630 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 15:52:14.630 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 15:52:16.644 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:52:16.645 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:52:16.646 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.646 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.648 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 15:52:16.648 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 15:52:16.648 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 15:52:16.650 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 15:52:16.650 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 15:52:16.650 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 15:52:16.651 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 15:52:16.652 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:52:16.653 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 15:52:16.654 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 15:52:16.655 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 0, range: 0 - 3000, default: 0
+2025-12-06 15:52:16.656 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 15:52:16.657 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 15:52:16.658 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 15:52:16.660 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 15:52:16.662 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 141@Repeat the identify process when the device is identified as USB2. -> 0, range: 0 - 1, default: 0
+2025-12-06 15:52:16.664 INFO  [3228] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 15:52:16.665 ERROR [3228] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 15:52:16.665 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.666 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:52:16.666 INFO  [3228] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 15:52:16.716 INFO  [26776] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.717 INFO  [26776] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:52:16.717 INFO  [26776] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:16.718 INFO  [26776] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 15:52:16.736 INFO  [26776] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:52:16.736 INFO  [26776] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 15:52:16.751 INFO  [26776] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:16.751 INFO  [26776] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:52:16.793 INFO  [24048] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.794 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:52:16.795 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:52:16.795 INFO  [24048] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.796 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:52:16.796 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:52:16.797 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 15:52:16.797 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 15:52:16.797 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 15:52:16.798 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 15:52:16.798 INFO  [24048] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 15:52:16.813 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 15:52:16.813 INFO  [24048] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 15:52:16.828 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 15:52:16.828 INFO  [24048] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 15:52:16.844 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 15:52:16.844 INFO  [24048] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 15:52:16.859 INFO  [24048] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 15:52:16.860 INFO  [24048] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:52:16.861 INFO  [21920] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:16.862 INFO  [21920] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:52:16.863 INFO  [21920] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:16.863 INFO  [21920] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 15:52:16.876 INFO  [21920] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 15:52:16.876 INFO  [21920] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:52:16.891 INFO  [21920] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:16.891 INFO  [21920] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 15:52:17.668 INFO  [3228] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 15:52:18.384 INFO  [6808] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 15:52:18.399 INFO  [6808] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 15:52:20.323 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 15:52:20.462 INFO  [27440] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007540419671, systemTimestamp=1765007540460395
+2025-12-06 15:52:20.498 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 15:52:23.869 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 15:52:24.046 INFO  [17944] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765007543990627, systemTimestamp=1765007544036044
+2025-12-06 15:52:24.075 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:52:24.090 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:52:24.108 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:52:24.123 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:52:24.138 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 15:52:24.154 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1557
+2025-12-06 15:52:24.170 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1557, range: 200 - 5000, default: 3000
+2025-12-06 15:52:24.171 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1557
+2025-12-06 15:52:24.185 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1557, range: 200 - 5000, default: 3000
+2025-12-06 15:52:24.186 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:52:24.201 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:24.202 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:24.203 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1557
+2025-12-06 15:52:24.217 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1557, range: 200 - 5000, default: 3000
+2025-12-06 15:52:24.280 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Depth create texture id:22
+2025-12-06 15:52:29.363 INFO  [21096] [OBSensorExt::startStream@810] startStream@IR, witdh=1280, height=800, fps=30, format=Y8
+2025-12-06 15:52:29.413 INFO  [17876] [OBSensorExt::newFrameCallback@61] First frame of IR received: timestamp=1765007549369558, systemTimestamp=1765007549411204
+2025-12-06 15:52:29.565 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:52:29.582 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:52:29.596 INFO  [21096] [PropertyManager::read@519] read property: 2025@IR Sensor Auto Exposure -> 1
+2025-12-06 15:52:29.613 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 1249
+2025-12-06 15:52:29.628 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 1249, range: 200 - 5000, default: 3000
+2025-12-06 15:52:29.631 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 1249
+2025-12-06 15:52:29.643 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 1249, range: 200 - 5000, default: 3000
+2025-12-06 15:52:29.643 INFO  [21096] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 15:52:29.659 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:29.660 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:29.661 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 1249
+2025-12-06 15:52:29.675 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 1249, range: 200 - 5000, default: 3000
+2025-12-06 15:52:29.683 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] IR create texture id:23
+2025-12-06 15:52:37.661 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:52:40.607 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 15:52:40.814 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:52:41.974 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 15:52:42.054 INFO  [23396] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765007562009430, systemTimestamp=1765007562045779
+2025-12-06 15:52:42.183 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:52:42.200 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:52:42.215 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:52:42.231 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:52:42.246 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 15:52:42.262 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1743
+2025-12-06 15:52:42.278 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1743, range: 200 - 5000, default: 3000
+2025-12-06 15:52:42.278 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1743
+2025-12-06 15:52:42.293 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1743, range: 200 - 5000, default: 3000
+2025-12-06 15:52:42.293 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:52:42.309 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:52:42.309 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:52:42.310 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1743
+2025-12-06 15:52:42.325 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1743, range: 200 - 5000, default: 3000
+2025-12-06 15:52:43.975 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@IR
+2025-12-06 15:52:44.180 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:52:46.129 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 15:52:46.609 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:52:46.624 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:52:46.641 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:52:46.656 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:52:50.335 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:52:50.351 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:52:50.367 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:52:50.383 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:52:50.998 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 15:52:51.170 INFO  [23396] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007571129590, systemTimestamp=1765007571170244
+2025-12-06 15:52:51.179 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 15:53:16.072 INFO  [21096] [OBSensorServer::startRecord@1552] Record File:./output/RecordFile/Orbbec Gemini 2_AY3N430006B_20251206155316.bag
+2025-12-06 15:53:23.229 INFO  [21096] [OBSensorServer::stopRecord@1558] Stop record succeed
+2025-12-06 15:53:42.304 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 15:53:42.360 INFO  [23656] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765007622276099, systemTimestamp=1765007622350257
+2025-12-06 15:53:42.510 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:53:42.526 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:53:42.542 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:53:42.558 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:53:42.574 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 15:53:42.589 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1036
+2025-12-06 15:53:42.607 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1036, range: 200 - 5000, default: 3000
+2025-12-06 15:53:42.608 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1036
+2025-12-06 15:53:42.620 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1036, range: 200 - 5000, default: 3000
+2025-12-06 15:53:42.620 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:53:42.635 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:53:42.636 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:53:42.637 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1036
+2025-12-06 15:53:42.652 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1036, range: 200 - 5000, default: 3000
+2025-12-06 15:53:42.769 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 15:53:42.979 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:53:45.132 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:53:46.171 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 15:53:46.251 INFO  [27204] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765007626206690, systemTimestamp=1765007626242527
+2025-12-06 15:53:46.385 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:53:46.400 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:53:46.417 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:53:46.433 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:53:46.448 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 15:53:46.464 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 887
+2025-12-06 15:53:46.482 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 887, range: 200 - 5000, default: 3000
+2025-12-06 15:53:46.483 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 887
+2025-12-06 15:53:46.496 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 887, range: 200 - 5000, default: 3000
+2025-12-06 15:53:46.496 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:53:46.513 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:53:46.513 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:53:46.514 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 887
+2025-12-06 15:53:46.529 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 887, range: 200 - 5000, default: 3000
+2025-12-06 15:53:46.530 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Depth create texture id:0
+2025-12-06 15:53:46.589 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Depth create texture id:22
+2025-12-06 15:53:58.606 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 15:53:58.757 INFO  [7328] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007638696251, systemTimestamp=1765007638757027
+2025-12-06 15:53:59.194 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 15:53:59.398 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:54:03.397 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 15:54:03.453 INFO  [26636] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765007643368666, systemTimestamp=1765007643442374
+2025-12-06 15:54:03.606 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:54:03.621 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:54:03.638 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:54:03.653 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:54:03.668 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 15:54:03.684 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 503
+2025-12-06 15:54:03.700 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 503, range: 200 - 5000, default: 3000
+2025-12-06 15:54:03.701 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 503
+2025-12-06 15:54:03.717 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 503, range: 200 - 5000, default: 3000
+2025-12-06 15:54:03.717 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:54:03.732 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:54:03.733 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:54:03.734 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 503
+2025-12-06 15:54:03.747 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 503, range: 200 - 5000, default: 3000
+2025-12-06 15:54:06.896 WARN  [7328] [OBSensorExt::newFrameCallback@77] sensor: Color fps too low. curStreamProfile fps: 30, fpsArrived_: 23.2626
+2025-12-06 15:54:55.166 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 15:54:55.381 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:54:55.969 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:55:02.002 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 15:55:02.139 INFO  [15440] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007702098039, systemTimestamp=1765007702139226
+2025-12-06 15:55:03.950 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 15:55:03.975 INFO  [14544] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765007695022140, systemTimestamp=1765007703974680
+2025-12-06 15:55:04.159 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:55:04.175 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:55:04.192 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:55:04.208 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:55:04.223 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 15:55:04.240 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 5000
+2025-12-06 15:55:04.256 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 5000, range: 200 - 5000, default: 3000
+2025-12-06 15:55:04.257 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 5000
+2025-12-06 15:55:04.272 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 5000, range: 200 - 5000, default: 3000
+2025-12-06 15:55:04.272 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 15:55:04.286 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 15:55:04.287 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:55:04.288 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 5000
+2025-12-06 15:55:04.302 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 5000, range: 200 - 5000, default: 3000
+2025-12-06 15:55:04.897 INFO  [21096] [OBSensorExt::startStream@810] startStream@IR, witdh=1280, height=800, fps=30, format=Y8
+2025-12-06 15:55:04.983 INFO  [18268] [OBSensorExt::newFrameCallback@61] First frame of IR received: timestamp=1765007704941344, systemTimestamp=1765007704983045
+2025-12-06 15:55:05.114 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:55:05.128 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:55:05.142 INFO  [21096] [PropertyManager::read@519] read property: 2025@IR Sensor Auto Exposure -> 1
+2025-12-06 15:55:05.159 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 5000
+2025-12-06 15:55:05.174 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 5000, range: 200 - 5000, default: 3000
+2025-12-06 15:55:05.174 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 5000
+2025-12-06 15:55:05.190 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 5000, range: 200 - 5000, default: 3000
+2025-12-06 15:55:05.190 INFO  [21096] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1082
+2025-12-06 15:55:05.204 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1082, range: 1000 - 15000, default: 1000
+2025-12-06 15:55:05.205 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 15:55:05.205 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 5000
+2025-12-06 15:55:05.221 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 5000, range: 200 - 5000, default: 3000
+2025-12-06 15:55:05.267 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] IR create texture id:23
+2025-12-06 15:55:06.833 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 15:55:07.037 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:55:21.149 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:55:21.213 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@IR
+2025-12-06 15:55:21.673 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:55:21.688 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:55:21.704 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:55:21.720 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:55:31.640 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:55:31.655 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:55:31.671 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:55:31.688 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:55:31.815 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 15:55:31.987 INFO  [4612] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007731947864, systemTimestamp=1765007731986876
+2025-12-06 15:55:31.998 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 15:55:33.487 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:55:33.964 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:55:33.979 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:55:33.995 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 15:55:34.011 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:55:46.324 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 15:55:46.340 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 15:55:46.357 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 15:55:46.372 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 15:55:46.502 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 15:55:46.639 INFO  [19792] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007746597725, systemTimestamp=1765007746639475
+2025-12-06 15:55:46.684 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 15:56:25.619 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:57:51.171 INFO  [21096] [OBSensorExt::setCurrentStreamProfile@308] setStreamProfile@2: 1920x1080 30fps MJPEG
+2025-12-06 15:57:54.210 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1920, height=1080, fps=30, format=MJPEG
+2025-12-06 15:57:54.347 INFO  [14240] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007874306002, systemTimestamp=1765007874346609
+2025-12-06 15:58:03.320 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:58:08.331 INFO  [21096] [OBSensorExt::setCurrentStreamProfile@308] setStreamProfile@2: 1920x1080 30fps RGB
+2025-12-06 15:58:11.190 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1920, height=1080, fps=30, format=RGB
+2025-12-06 15:58:11.332 INFO  [8908] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765007891276190, systemTimestamp=1765007891326273
+2025-12-06 15:58:14.547 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 15:58:16.939 INFO  [21096] [OBSensorExt::setCurrentStreamProfile@308] setStreamProfile@2: 1920x1080 30fps MJPEG
+2025-12-06 16:17:03.095 DEBUG [20728] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@64] device removed:Orbbec Gemini2-uid:4353707
+2025-12-06 19:34:28.161 DEBUG [9968] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@78] device added:Orbbec Gemini2-uid:4353707
+2025-12-06 19:34:32.428 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 19:34:32.428 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 19:34:32.428 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 19:34:32.428 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 19:34:32.428 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 19:34:32.428 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 19:34:34.433 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 19:34:34.434 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 19:34:34.435 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.435 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.436 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 19:34:34.437 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 19:34:34.437 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 19:34:34.438 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 19:34:34.438 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 19:34:34.438 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 19:34:34.438 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 19:34:34.439 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 19:34:34.439 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 19:34:34.440 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 19:34:34.441 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 0, range: 0 - 3000, default: 0
+2025-12-06 19:34:34.442 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 19:34:34.443 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 19:34:34.444 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 19:34:34.445 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 19:34:34.446 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 141@Repeat the identify process when the device is identified as USB2. -> 0, range: 0 - 1, default: 0
+2025-12-06 19:34:34.448 INFO  [10600] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 19:34:34.449 ERROR [10600] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 19:34:34.449 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.449 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 19:34:34.449 INFO  [10600] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 19:34:34.524 INFO  [24172] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.525 INFO  [24172] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 19:34:34.525 INFO  [24172] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 19:34:34.526 INFO  [24172] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 19:34:34.542 INFO  [24172] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 19:34:34.542 INFO  [24172] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 19:34:34.558 INFO  [24172] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 19:34:34.558 INFO  [24172] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 19:34:34.602 INFO  [29876] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.604 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 19:34:34.604 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 19:34:34.605 INFO  [29876] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.606 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 19:34:34.606 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 19:34:34.607 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 19:34:34.607 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 19:34:34.608 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 19:34:34.608 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 19:34:34.609 INFO  [29876] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 19:34:34.621 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 19:34:34.621 INFO  [29876] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 19:34:34.636 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 19:34:34.637 INFO  [29876] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 19:34:34.651 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 19:34:34.652 INFO  [29876] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 19:34:34.667 INFO  [29876] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 19:34:34.667 INFO  [29876] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 19:34:34.668 INFO  [29864] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:34.669 INFO  [29864] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 19:34:34.669 INFO  [29864] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 19:34:34.670 INFO  [29864] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 19:34:34.683 INFO  [29864] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 19:34:34.683 INFO  [29864] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 19:34:34.699 INFO  [29864] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 19:34:34.699 INFO  [29864] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 19:34:35.459 INFO  [10600] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 19:34:35.557 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 19:34:35.693 INFO  [25108] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765020875655618, systemTimestamp=1765020875692566
+2025-12-06 19:34:35.707 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 19:34:36.168 INFO  [6304] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 19:34:36.183 INFO  [6304] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 19:34:44.893 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 19:34:45.069 INFO  [21644] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765020885012824, systemTimestamp=1765020885058726
+2025-12-06 19:34:45.094 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 19:34:45.109 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 19:34:45.125 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 19:34:45.141 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 19:34:45.156 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 19:34:45.171 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 2089
+2025-12-06 19:34:45.188 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 2089, range: 200 - 5000, default: 3000
+2025-12-06 19:34:45.189 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 2089
+2025-12-06 19:34:45.203 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 2089, range: 200 - 5000, default: 3000
+2025-12-06 19:34:45.204 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 19:34:45.219 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 19:34:45.220 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:45.220 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 2089
+2025-12-06 19:34:45.235 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 2089, range: 200 - 5000, default: 3000
+2025-12-06 19:34:45.247 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Depth create texture id:22
+2025-12-06 19:34:55.012 INFO  [21096] [OBSensorExt::startStream@810] startStream@IR, witdh=1280, height=800, fps=30, format=Y8
+2025-12-06 19:34:55.079 INFO  [30920] [OBSensorExt::newFrameCallback@61] First frame of IR received: timestamp=1765020895034358, systemTimestamp=1765020895076724
+2025-12-06 19:34:55.222 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 19:34:55.238 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 19:34:55.253 INFO  [21096] [PropertyManager::read@519] read property: 2025@IR Sensor Auto Exposure -> 1
+2025-12-06 19:34:55.268 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 967
+2025-12-06 19:34:55.285 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 967, range: 200 - 5000, default: 3000
+2025-12-06 19:34:55.286 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 967
+2025-12-06 19:34:55.299 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 967, range: 200 - 5000, default: 3000
+2025-12-06 19:34:55.299 INFO  [21096] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 19:34:55.315 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 19:34:55.315 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 19:34:55.316 INFO  [21096] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 967
+2025-12-06 19:34:55.330 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 967, range: 200 - 5000, default: 3000
+2025-12-06 19:34:55.349 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] IR create texture id:23
+2025-12-06 19:34:57.174 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@IR
+2025-12-06 19:34:57.379 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 19:35:02.472 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 19:35:02.583 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 19:35:03.060 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 19:35:03.076 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 19:35:03.092 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 19:35:03.109 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 19:35:22.332 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 19:35:22.348 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 19:35:22.363 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 19:35:22.380 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 19:35:22.858 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 19:35:22.997 INFO  [26084] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765020922960884, systemTimestamp=1765020922996699
+2025-12-06 19:35:23.036 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 19:35:32.016 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 20:01:15.261 DEBUG [8376] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@64] device removed:Orbbec Gemini2-uid:4353707
+2025-12-06 21:27:46.811 DEBUG [15236] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@78] device added:Orbbec Gemini2-uid:4353707
+2025-12-06 21:27:51.168 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 21:27:51.169 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 21:27:51.169 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 21:27:51.169 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 21:27:51.169 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 21:27:51.169 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 21:27:53.181 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 21:27:53.184 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:27:53.185 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.185 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.186 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 21:27:53.186 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 21:27:53.186 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 21:27:53.189 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 21:27:53.189 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 21:27:53.189 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 21:27:53.190 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 21:27:53.191 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:27:53.191 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:27:53.193 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 21:27:53.193 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 394, range: 0 - 3000, default: 0
+2025-12-06 21:27:53.195 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 21:27:53.196 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 21:27:53.197 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 21:27:53.200 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 21:27:53.201 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 141@Repeat the identify process when the device is identified as USB2. -> 0, range: 0 - 1, default: 0
+2025-12-06 21:27:53.204 INFO  [16872] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 21:27:53.208 ERROR [16872] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 21:27:53.209 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.209 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 21:27:53.210 INFO  [16872] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 21:27:53.306 INFO  [32092] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.306 INFO  [32092] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:27:53.307 INFO  [32092] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:27:53.307 INFO  [32092] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 21:27:53.321 INFO  [32092] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:27:53.322 INFO  [32092] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 21:27:53.336 INFO  [32092] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:27:53.336 INFO  [32092] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:27:53.417 INFO  [11396] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.418 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 21:27:53.419 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 21:27:53.419 INFO  [11396] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.421 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 21:27:53.422 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 21:27:53.423 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 21:27:53.423 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 21:27:53.425 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 21:27:53.425 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 21:27:53.426 INFO  [11396] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 21:27:53.429 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 21:27:53.430 INFO  [11396] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 21:27:53.445 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 21:27:53.446 INFO  [11396] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 21:27:53.461 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 21:27:53.462 INFO  [11396] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 21:27:53.475 INFO  [11396] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 21:27:53.475 INFO  [11396] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:27:53.538 INFO  [18052] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:27:53.540 INFO  [18052] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:27:53.541 INFO  [18052] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:27:53.542 INFO  [18052] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 21:27:53.555 INFO  [18052] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:27:53.555 INFO  [18052] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 21:27:53.569 INFO  [18052] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:27:53.569 INFO  [18052] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:27:54.220 INFO  [16872] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 21:27:54.933 INFO  [20804] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 21:27:54.948 INFO  [20804] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 21:33:39.868 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 21:33:40.009 INFO  [2716] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765028019969638, systemTimestamp=1765028020006721
+2025-12-06 21:33:40.072 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Color create texture id:21
+2025-12-06 21:33:49.216 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 21:37:23.550 INFO  [21096] [OBSensorExt::startStream@810] startStream@Color, witdh=1280, height=720, fps=30, format=MJPEG
+2025-12-06 21:37:23.689 INFO  [33592] [OBSensorExt::newFrameCallback@61] First frame of Color received: timestamp=1765028243658773, systemTimestamp=1765028243687885
+2025-12-06 21:37:28.159 INFO  [21096] [OBSensorExt::startStream@810] startStream@Depth, witdh=1280, height=800, fps=30, format=RLE
+2025-12-06 21:37:28.362 INFO  [21096] [PropertyManager::read@523] read property: 40@Max Diff -> 256
+2025-12-06 21:37:28.378 INFO  [21096] [PropertyManager::read@523] read property: 41@Max Speckle Size -> 200
+2025-12-06 21:37:28.384 INFO  [34736] [OBSensorExt::newFrameCallback@61] First frame of Depth received: timestamp=1765028248287003, systemTimestamp=1765028248331581
+2025-12-06 21:37:28.394 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 1
+2025-12-06 21:37:28.410 INFO  [21096] [PropertyManager::read@523] read property: 119@Laser Energy Actual Level -> 5
+2025-12-06 21:37:28.424 INFO  [21096] [PropertyManager::read@519] read property: 2016@Depth Sensor Auto Exposure -> 1
+2025-12-06 21:37:28.441 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1228
+2025-12-06 21:37:28.460 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1228, range: 200 - 5000, default: 3000
+2025-12-06 21:37:28.461 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1228
+2025-12-06 21:37:28.473 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1228, range: 200 - 5000, default: 3000
+2025-12-06 21:37:28.473 INFO  [21096] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 21:37:28.488 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:37:28.489 INFO  [21096] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:37:28.490 INFO  [21096] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 1228
+2025-12-06 21:37:28.504 INFO  [21096] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 1228, range: 200 - 5000, default: 3000
+2025-12-06 21:37:28.584 INFO  [21096] [ImageSensorMonitorWidget::drawContent@299] Depth create texture id:22
+2025-12-06 21:41:10.958 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Color
+2025-12-06 21:41:11.468 INFO  [21096] [OBSensorExt::stopStream@836] stopStream@Depth
+2025-12-06 21:41:11.679 INFO  [21096] [PropertyManager::read@519] read property: 3@Laser emitter enable -> 0
+2025-12-06 21:47:11.269 DEBUG [24936] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@64] device removed:Orbbec Gemini2-uid:4353707
+2025-12-06 21:47:24.591 DEBUG [29844] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@78] device added:Orbbec Gemini2-uid:4353707
+2025-12-06 21:47:28.807 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 21:47:28.807 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 21:47:28.807 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 21:47:28.807 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 21:47:28.807 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 21:47:28.807 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 21:47:30.809 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 21:47:30.811 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:47:30.812 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:30.812 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:30.814 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 21:47:30.814 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 21:47:30.814 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 21:47:30.816 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 21:47:30.816 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 21:47:30.816 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 21:47:30.817 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 21:47:30.819 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:47:30.819 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:47:30.823 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 21:47:30.825 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 0, range: 0 - 3000, default: 0
+2025-12-06 21:47:30.837 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 21:47:30.839 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 21:47:30.840 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 21:47:30.841 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 21:47:30.842 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 141@Repeat the identify process when the device is identified as USB2. -> 0, range: 0 - 1, default: 0
+2025-12-06 21:47:30.845 INFO  [30900] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 21:47:30.846 ERROR [30900] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 21:47:30.846 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:30.846 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 21:47:30.846 INFO  [30900] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 21:47:30.974 INFO  [33604] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:30.974 INFO  [33604] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:47:30.975 INFO  [33604] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:47:30.975 INFO  [33604] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 21:47:30.979 INFO  [33604] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:47:30.979 INFO  [33604] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 21:47:30.994 INFO  [33604] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:47:30.995 INFO  [33604] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:47:31.028 INFO  [30664] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:31.029 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 21:47:31.029 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 21:47:31.030 INFO  [30664] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:31.031 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 21:47:31.031 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 21:47:31.031 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 21:47:31.032 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 21:47:31.032 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 21:47:31.033 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 21:47:31.033 INFO  [30664] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 21:47:31.041 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 21:47:31.041 INFO  [30664] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 21:47:31.056 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 21:47:31.060 INFO  [30664] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 21:47:31.072 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 21:47:31.073 INFO  [30664] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 21:47:31.088 INFO  [30664] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 21:47:31.088 INFO  [30664] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:47:31.150 INFO  [30960] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:47:31.153 INFO  [30960] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:47:31.154 INFO  [30960] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:47:31.155 INFO  [30960] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 21:47:31.165 INFO  [30960] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:47:31.166 INFO  [30960] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 21:47:31.181 INFO  [30960] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:47:31.181 INFO  [30960] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:47:31.847 INFO  [30900] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 21:47:32.563 INFO  [31848] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 21:47:32.581 INFO  [31848] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
+2025-12-06 21:47:43.855 DEBUG [24008] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@64] device removed:Orbbec Gemini2-uid:4353707
+2025-12-06 21:48:10.231 DEBUG [10148] [OBSensorServer::{ctor}::<lambda_f3b6e29ed44db512130aaaa69855b081>::operator ()@78] device added:Orbbec Gemini2-uid:4353707
+2025-12-06 21:48:14.395 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:EdgeNoiseRemovalFilter enable:0
+2025-12-06 21:48:14.395 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:SpatialAdvancedFilter enable:0
+2025-12-06 21:48:14.395 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:TemporalFilter enable:0
+2025-12-06 21:48:14.395 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:HoleFillingFilter enable:0
+2025-12-06 21:48:14.395 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:DisparityTransform enable:1
+2025-12-06 21:48:14.395 DEBUG [21096] [FrameFilterManager::FrameFilterManager@13] filter name:ThresholdFilter enable:1
+2025-12-06 21:48:16.411 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 2@LDP enable -> 1, range: 0 - 1, default: 0
+2025-12-06 21:48:16.412 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 3@Laser emitter enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:48:16.414 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 17@HoleFilter -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.414 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 24@Depth soft filter -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.414 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 32@LDP Status -> 0, range: 0 - 1, default: 0
+2025-12-06 21:48:16.414 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 40@Max Diff -> 256, range: 1 - 10000, default: 256
+2025-12-06 21:48:16.414 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 41@Max Speckle Size -> 200, range: 1 - 1000, default: 200
+2025-12-06 21:48:16.415 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 63@depth align hardware mode int -> -1, range: 0 - 4, default: 0
+2025-12-06 21:48:16.415 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 75@Depth Precision Level -> 0, range: 6 - 0, default: 0
+2025-12-06 21:48:16.415 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 85@Disparity to depth by hardware -> 0, range: 0 - 1, default: 1
+2025-12-06 21:48:16.416 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 87@Watchdog Enable -> 0, range: 0 - 0, default: 0
+2025-12-06 21:48:16.417 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 88@External Signal Reset Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:48:16.417 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 89@Heartbeat Detection Enable -> 0, range: 0 - 1, default: 0
+2025-12-06 21:48:16.418 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 99@Laser Energy Level Control -> 5, range: 0 - 5, default: 5
+2025-12-06 21:48:16.419 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 100@LDP Measure Distance -> 0, range: 0 - 3000, default: 0
+2025-12-06 21:48:16.419 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 105@Trigger out enable -> 1, range: 0 - 1, default: 0
+2025-12-06 21:48:16.420 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 106@Reset timestamp delay in us -> 0, range: 0 - 10000000, default: 10000
+2025-12-06 21:48:16.421 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 113@Capture Image Frame Number -> 1, range: 1 - 254, default: 1
+2025-12-06 21:48:16.422 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 119@Laser Energy Actual Level -> 5, range: 0 - 5, default: 5
+2025-12-06 21:48:16.423 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 141@Repeat the identify process when the device is identified as USB2. -> 0, range: 0 - 1, default: 0
+2025-12-06 21:48:16.427 INFO  [22768] [PropertyManager::syncProperty@399] sync property: 2028@IR channel data source -> 0, range: 0 - 1, default: 0
+2025-12-06 21:48:16.428 ERROR [22768] [PropertyManager::syncProperty@441] init property failed: 2029@RM Filter Status, Request failed, device response with error, errorCode: 2, msg: 
+2025-12-06 21:48:16.428 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 3004@Disparity to depth by software -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.428 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 3009@Accel frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 21:48:16.428 INFO  [22768] [PropertyManager::syncProperty@392] sync property: 3010@Gyro frame correction -> 0, range: 0 - 1, default: 1
+2025-12-06 21:48:16.536 INFO  [4852] [PropertyManager::syncProperty@392] sync property: 2025@IR Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.537 INFO  [4852] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:48:16.538 INFO  [4852] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:48:16.538 INFO  [4852] [PropertyManager::read@523] read property: 2026@IR Sensor Exposure(us) -> 3000
+2025-12-06 21:48:16.552 INFO  [4852] [PropertyManager::syncProperty@399] sync property: 2026@IR Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:48:16.552 INFO  [4852] [PropertyManager::read@523] read property: 2027@IR Sensor Gain -> 1000
+2025-12-06 21:48:16.566 INFO  [4852] [PropertyManager::syncProperty@399] sync property: 2027@IR Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:48:16.566 INFO  [4852] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:48:16.652 INFO  [33260] [PropertyManager::syncProperty@392] sync property: 2000@Color Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.653 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 21:48:16.653 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 21:48:16.654 INFO  [33260] [PropertyManager::syncProperty@392] sync property: 2003@Auto White Balance -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.655 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 21:48:16.655 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 21:48:16.656 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2006@UVC image sharpness setting -> 99, range: 0 - 255, default: 99
+2025-12-06 21:48:16.656 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2008@UVC image saturation setting -> 32, range: 0 - 255, default: 32
+2025-12-06 21:48:16.656 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2009@UVC image contrast setting -> 40, range: 0 - 255, default: 40
+2025-12-06 21:48:16.657 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2015@Power Line Frequency -> 0, range: 0 - 2, default: 0
+2025-12-06 21:48:16.658 INFO  [33260] [PropertyManager::read@523] read property: 2001@Color Sensor Exposure -> 10000
+2025-12-06 21:48:16.675 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2001@Color Sensor Exposure -> 10000, range: 0 - 33000, default: 10000
+2025-12-06 21:48:16.675 INFO  [33260] [PropertyManager::read@523] read property: 2005@UVC image brightness -> 52
+2025-12-06 21:48:16.692 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2005@UVC image brightness -> 52, range: 1 - 255, default: 52
+2025-12-06 21:48:16.692 INFO  [33260] [PropertyManager::read@523] read property: 2002@Color Sensor Gain -> 101
+2025-12-06 21:48:16.706 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2002@Color Sensor Gain -> 101, range: 1 - 255, default: 101
+2025-12-06 21:48:16.706 INFO  [33260] [PropertyManager::read@523] read property: 2004@UVC image white balance setting -> 5000
+2025-12-06 21:48:16.721 INFO  [33260] [PropertyManager::syncProperty@399] sync property: 2004@UVC image white balance setting -> 5000, range: 2800 - 6800, default: 5000
+2025-12-06 21:48:16.721 INFO  [33260] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:48:16.768 INFO  [33940] [PropertyManager::syncProperty@392] sync property: 2016@Depth Sensor Auto Exposure -> 1, range: 0 - 1, default: 1
+2025-12-06 21:48:16.770 INFO  [33940] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:48:16.771 INFO  [33940] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:48:16.772 INFO  [33940] [PropertyManager::read@523] read property: 2017@Depth Sensor Exposure(us) -> 3000
+2025-12-06 21:48:16.784 INFO  [33940] [PropertyManager::syncProperty@399] sync property: 2017@Depth Sensor Exposure(us) -> 3000, range: 200 - 5000, default: 3000
+2025-12-06 21:48:16.785 INFO  [33940] [PropertyManager::read@523] read property: 2018@Depth Sensor Gain -> 1000
+2025-12-06 21:48:16.800 INFO  [33940] [PropertyManager::syncProperty@399] sync property: 2018@Depth Sensor Gain -> 1000, range: 1000 - 15000, default: 1000
+2025-12-06 21:48:16.801 INFO  [33940] [OBSensorExt::syncPropertiesFunc@1092] OBSensorExt sync all properties finish.
+2025-12-06 21:48:17.432 INFO  [22768] [OBDeviceExt::{ctor}::<lambda_6b5b685ad19325c02d26d4e3d54cbeaf>::operator ()@111] OBDeviceExt sync all properties finish.
+2025-12-06 21:48:18.137 INFO  [26768] [PropertyManager::read@519] read property: 85@Disparity to depth by hardware -> 0
+2025-12-06 21:48:18.153 INFO  [26768] [PropertyManager::read@519] read property: 3004@Disparity to depth by software -> 1
